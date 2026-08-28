@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-## CodeCafé
+## DevSphere
 
 ![Build](https://img.shields.io/github/actions/workflow/status/mrktsm/codecafe/ci.yml?branch=main&label=build&logo=github)
 ![MIT License](https://img.shields.io/github/license/mrktsm/codecafe?label=license)
